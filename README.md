@@ -12,6 +12,7 @@ This project visualises brain regions which are activated in fMRI studies relate
 | music_fMRI.ipynb                        | Jupyter notebook containing the code and visualisations |
 | anatomical.nii.gz                       | structural MRI scan                                     |
 | music_uniformity-test_z_FDR_0.01.nii.gz | statistical map for music                               |
+| pull-request.png                        | screenshot of pull request                              | 
 | README.md                               | documentation of the project                            |
 
 ## Python packages
