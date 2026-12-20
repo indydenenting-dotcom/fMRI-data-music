@@ -1,0 +1,11 @@
+Hi, it's Julia. As we both have chosen music I thought it would be fun to see what you came up with!
+
+First of all, very good job!
+It's good that you mention that the data should be downloaded from the original source, because that's important for glob.glob to work.
+Furthermore, I like that you import all the packages in one separate section, which makes your code more organized. I do see that you import numpy without later using np.
+What also makes your code easier to read is the fact that you put the specifications of the figure and histogram underneath each other, instead of in one line. I might go and change that in my code ;).
+It's also great that you often run checks with the print() function.
+To further personalize your histogram you could play around with how many bins you use.
+
+Overall, very nice work; I learned from it!
+Enjoy your Christmas break :)!
